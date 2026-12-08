@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills de Claude para tu tesis</title>
+<meta name="description" content="13 skills gratuitas de Claude en español para redactar, revisar y defender tu tesis: marco teórico, metodología, resultados, APA 7, Vancouver, ICONTEC y UPEL.">
+<meta property="og:title" content="Skills de Claude para tu tesis">
+<meta property="og:description" content="13 skills gratuitas en español para redactar, revisar y defender tu tesis con Claude.">
+<meta property="og:image" content="https://dann7studio.github.io/skills-tesis-claude/vista-previa.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo-d7.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --bg: #faf7f2; --surface: #ffffff; --ink: #1d1a24; --muted: #5d5868;
+    --line: #e7e1d8; --accent: #c2410c; --accent-ink: #ffffff; --violet: #6d28d9;
+    --chip: #f3ede4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14111c; --surface: #1d1928; --ink: #f1edf7; --muted: #a8a1b8;
+      --line: #2f2a3d; --accent: #f97316; --accent-ink: #1a0f05; --violet: #a78bfa; --chip: #262135; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--violet); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 max(20px, env(safe-area-inset-left)); }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none; color: var(--ink); }
+  .brand img { width: 36px; height: 36px; border-radius: 50%; }
+  .top nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 15px; }
+  .top nav a { color: var(--muted); text-decoration: none; }
+  .top nav a:hover { color: var(--ink); }
+  h1, h2, h3 { font-family: Fraunces, Georgia, serif; line-height: 1.15; text-wrap: balance; margin: 0; }
+  .hero { padding-block: 56px 40px; display: grid; gap: 22px; max-width: 760px; }
+  .eyebrow { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  .hero h1 { font-size: clamp(38px, 6vw, 62px); }
+  .hero p { font-size: 19px; color: var(--muted); margin: 0; max-width: 62ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 10px;
+    font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--surface); }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .facts span { background: var(--chip); border-radius: 999px; padding: 5px 12px; font-size: 14px; color: var(--muted); }
+  section { padding-block: 44px; border-top: 1px solid var(--line); }
+  section > h2 { font-size: clamp(28px, 4vw, 36px); margin-bottom: 8px; }
+  .lead { color: var(--muted); margin: 0 0 28px; max-width: 65ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; min-width: 0; }
+  .card .n { font-size: 12px; color: var(--accent); font-weight: 600; letter-spacing: .08em; }
+  .card h3 { font-family: Inter, system-ui, sans-serif; font-size: 16px; font-weight: 600; margin: 6px 0 4px; }
+  .card code { font-size: 12.5px; color: var(--muted); word-break: break-all; }
+  .card p { margin: 8px 0 0; font-size: 14.5px; color: var(--muted); }
+  .group { margin: 30px 0 12px; font-size: 14px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .steps ol { margin: 10px 0 0; padding-left: 20px; }
+  .steps li { margin-bottom: 8px; }
+  .steps h3 { font-size: 22px; }
+  pre { background: var(--chip); border-radius: 10px; padding: 12px 14px; overflow-x: auto; font-size: 13.5px; }
+  .note { font-size: 14.5px; color: var(--muted); background: var(--chip); border-radius: 12px; padding: 14px 16px; margin-top: 18px; }
+  .author { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .author img { width: 96px; height: 96px; border-radius: 50%; }
+  .author > div { min-width: 0; flex: 1 1 300px; }
+  footer { padding-block: 32px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#"><img src="logo-d7.png" alt="Logo D7 Studio"> Skills para tesis</a>
+    <nav>
+      <a href="#skills">Skills</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#autor">Autor</a>
+      <a href="https://github.com/dann7studio/skills-tesis-claude">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="eyebrow">Gratis · En español · Código abierto</div>
+    <h1>Skills de Claude para escribir y defender tu tesis</h1>
+    <p>13 skills que le enseñan a Claude a acompañarte en cada parte del trabajo de grado: del planteamiento a la sustentación, con las normas de citación que exige tu universidad.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/dann7studio/skills-tesis-claude/releases/latest">Descargar las skills</a>
+      <a class="btn" href="#instalar">Cómo instalarlas</a>
+    </div>
+    <div class="facts"><span>APA 7</span><span>Vancouver</span><span>ICONTEC (Colombia)</span><span>UPEL 2025 (Venezuela)</span><span>Claude.ai y Claude Code</span></div>
+  </div>
+
+  <section id="skills">
+    <h2>Qué incluye</h2>
+    <p class="lead">Cada skill es una guía que Claude sigue cuando trabajas en esa parte de la tesis. No escribe por ti: te ayuda a hacerlo bien y con tu propia voz.</p>
+
+    <div class="group">Escribir la tesis</div>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>Redacción</h3><code>redaccion-tesis</code><p>Redactar secciones en español académico claro.</p></div>
+      <div class="card"><div class="n">02</div><h3>Marco teórico</h3><code>tesis-marco-teorico</code><p>Antecedentes, bases teóricas y revisión de literatura.</p></div>
+      <div class="card"><div class="n">03</div><h3>Metodología</h3><code>tesis-metodologia</code><p>Enfoque, diseño, población, muestra y técnicas.</p></div>
+      <div class="card"><div class="n">04</div><h3>Instrumentos</h3><code>tesis-instrumentos</code><p>Encuestas, entrevistas y su validación.</p></div>
+      <div class="card"><div class="n">05</div><h3>Resultados</h3><code>tesis-resultados</code><p>Presentar y analizar resultados, tablas y figuras.</p></div>
+      <div class="card"><div class="n">06</div><h3>Voz propia</h3><code>tesis-voz-propia</code><p>Que el texto suene a ti y no a un texto genérico.</p></div>
+    </div>
+
+    <div class="group">Revisar y entregar</div>
+    <div class="grid">
+      <div class="card"><div class="n">07</div><h3>Referencias</h3><code>tesis-referencias</code><p>Cruzar citas y lista de referencias, y corregirlas.</p></div>
+      <div class="card"><div class="n">08</div><h3>Formato</h3><code>tesis-formato</code><p>Márgenes, títulos, portada y presentación del documento.</p></div>
+      <div class="card"><div class="n">09</div><h3>Sustentación</h3><code>tesis-defensa</code><p>Preparar la defensa y las preguntas del jurado.</p></div>
+    </div>
+
+    <div class="group">Normas de citación y presentación</div>
+    <div class="grid">
+      <div class="card"><div class="n">10</div><h3>APA 7.ª edición</h3><code>normas-apa-7</code><p>Citas, referencias, tablas y formato en español.</p></div>
+      <div class="card"><div class="n">11</div><h3>Vancouver</h3><code>normas-vancouver</code><p>El estilo numérico de ciencias de la salud.</p></div>
+      <div class="card"><div class="n">12</div><h3>ICONTEC</h3><code>normas-icontec</code><p>NTC 1486, 5613 y 4490, contrastadas con guías de cuatro universidades colombianas.</p></div>
+      <div class="card"><div class="n">13</div><h3>UPEL 2025</h3><code>normas-upel-2025</code><p>Manual UPEL 7.ª edición: formato, portada, actas y citas.</p></div>
+    </div>
+  </section>
+
+  <section id="instalar">
+    <h2>Cómo instalarlas</h2>
+    <p class="lead">Descarga el archivo <strong>.skill</strong> de la skill que necesites desde la página de descargas. Puedes instalar una, varias o todas.</p>
+    <div class="steps">
+      <div class="card">
+        <h3>En Claude.ai</h3>
+        <ol>
+          <li>Entra a <a href="https://github.com/dann7studio/skills-tesis-claude/releases/latest">la página de descargas</a> y baja los archivos <code>.skill</code>.</li>
+          <li>En Claude, abre <strong>Configuración → Capacidades</strong>.</li>
+          <li>En <strong>Skills</strong>, toca <strong>Subir skill</strong> y elige el archivo.</li>
+          <li>Listo: Claude la usará sola cuando trabajes en esa parte de la tesis.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>En Claude Code</h3>
+        <ol>
+          <li>Descarga o clona el repositorio.</li>
+          <li>Copia la carpeta de la skill dentro de tu carpeta de skills:</li>
+        </ol>
+        <pre>git clone https://github.com/dann7studio/skills-tesis-claude
+cp -r skills-tesis-claude/skills/* ~/.claude/skills/</pre>
+      </div>
+    </div>
+    <p class="note">Las skills funcionan en los planes de Claude que permiten skills. Si tu universidad tiene una guía propia de formato o citación, compártela con Claude: siempre manda sobre la norma general.</p>
+  </section>
+
+  <section id="autor">
+    <h2>Quién las hizo</h2>
+    <div class="author">
+      <img src="logo-d7.png" alt="Logo D7 Studio">
+      <div>
+        <p style="margin:0 0 6px"><strong>Daniel Collantes Bustamante</strong> · D7 Studio</p>
+        <p style="margin:0;color:var(--muted)">Especialista en IA y herramientas de investigación. Enseño a estudiantes de pregrado, maestría y doctorado a usar Claude para investigar y escribir mejor.</p>
+        <div class="actions" style="margin-top:14px">
+          <a class="btn" href="https://herramientasiainvestigacion.com">herramientasiainvestigacion.com</a>
+          <a class="btn" href="https://www.instagram.com/dann7studio">Instagram @dann7studio</a>
+        </div>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:26px">
+      <div class="card"><div class="n">CURSO</div><h3>Claude de 0 a 100</h3><p>Domina Claude desde cero: chat, proyectos, skills y automatización.</p><p><a href="https://pay.hotmart.com/F108730910B">Ver el curso →</a></p></div>
+      <div class="card"><div class="n">CURSO</div><h3>Herramientas de IA para Investigación</h3><p>Para quienes escriben tesis o artículos y quieren usar la IA con rigor.</p><p><a href="https://pay.hotmart.com/S108728978S">Ver el curso →</a></p></div>
+    </div>
+  </section>
+
+  <footer>
+    Licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">CC BY-NC 4.0</a>: puedes usarlas, compartirlas y adaptarlas citando al autor, pero no venderlas. ·
+    <a href="https://github.com/dann7studio/skills-tesis-claude">Código en GitHub</a>
+  </footer>
+</div>
+</body>
+</html>

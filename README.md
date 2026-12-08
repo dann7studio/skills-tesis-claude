@@ -2,6 +2,8 @@
 
 Skills en español para que Claude ayude a redactar, revisar y defender trabajos de grado y tesis.
 
+**[⬇️ Descargar las skills (versión más reciente)](https://github.com/dann7studio/skills-tesis-claude/releases/latest)** · **[🌐 Página del proyecto](https://dann7studio.github.io/skills-tesis-claude/)**
+
 | Skill | Para qué sirve |
 | --- | --- |
 | `redaccion-tesis` | Redactar secciones de la tesis |
