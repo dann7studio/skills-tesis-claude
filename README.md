@@ -15,6 +15,8 @@ Skills en español para que Claude ayude a redactar, revisar y defender trabajos
 | `tesis-defensa` | Preparar la sustentación |
 | `normas-apa-7` | Normas APA 7.ª edición |
 | `normas-vancouver` | Normas Vancouver |
+| `normas-icontec` | Normas ICONTEC (Colombia): NTC 1486, 5613 y 4490 |
+| `normas-upel-2025` | Manual UPEL 2025 (Venezuela): formato, portada, actas y citas |
 
 ## Cómo instalarlas
 
