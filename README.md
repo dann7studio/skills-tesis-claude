@@ -20,3 +20,14 @@ Skills en español para que Claude ayude a redactar, revisar y defender trabajos
 
 - **Claude Code:** copia la carpeta de la skill a `~/.claude/skills/`.
 - **Claude.ai:** sube el `.zip` de la carpeta (o el `.skill` de `paquetes/`) en Configuración → Capacidades → Skills.
+
+## Autor
+
+**Daniel Collantes Bustamante** · D7 Studio · Especialista en IA y herramientas de investigación.
+[herramientasiainvestigacion.com](https://herramientasiainvestigacion.com) · [Instagram @dann7studio](https://www.instagram.com/dann7studio)
+
+## Licencia
+
+[![CC BY-NC 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
+
+Puedes usar, compartir y adaptar estas skills citando al autor, pero no venderlas. Detalles en [LICENSE](LICENSE).
